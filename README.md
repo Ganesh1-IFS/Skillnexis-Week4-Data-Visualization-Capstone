@@ -19,6 +19,7 @@ I worked on the project from the beginning by exploring and cleaning the dataset
 - Python
 - Pandas
 - Microsoft Excel
+- Power BI and Linear Regression
 - Tableau Public
 
 ## Data Analysis Process
